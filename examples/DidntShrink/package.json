@@ -1,0 +1,1 @@
+{"name":"didnt-shrink","private":true,"type":"module","scripts":{"build":"esbuild src/film.src.js --bundle --minify --format=iife --outfile=film.js"},"dependencies":{"three":"0.170.0"},"devDependencies":{"esbuild":"^0.24.0"}}
