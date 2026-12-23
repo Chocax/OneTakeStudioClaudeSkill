@@ -78,7 +78,7 @@ git clone https://github.com/Chocax/OneTakeStudioClaudeSkill.git
 cp -r OneTakeStudioClaudeSkill/skills/* ~/.claude/skills/
 ```
 
-That is for Claude Code. In the Claude app, zip each folder inside `skills/` and add it from your skills settings.
+That is for Claude Code. In the Claude app, download the two zips from the [latest release](https://github.com/Chocax/OneTakeStudioClaudeSkill/releases/latest) and add them from your skills settings.
 
 | Skill | What it does |
 | --- | --- |
@@ -107,8 +107,13 @@ npx hyperframes render --output film.mp4
 
 ## Credits
 
+- `video-efectos-sonido` comes from [motion-graphics](https://github.com/Barty-Bart/motion-graphics) by Bart, with a method by [Vox](https://x.com/Voxyz_ai/status/2109358372873183564).
 - Rendered with [HyperFrames](https://github.com/heygen-com/hyperframes) and [GSAP](https://gsap.com). Part of the art direction method is inspired by [Cinetic](https://github.com/Leonxlnx/cinetic).
 - These films are unofficial. No brand made, paid for or approved them. The Angular logo belongs to the Angular team and is used under CC BY 4.0.
 - Sources, fonts and licences are in each film's folder. Sound effects: [licences](skills/video-efectos-sonido/LICENSES.md).
+
+## Licence
+
+[MIT](LICENSE) for what was made here. Other people's work keeps its own terms: see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 Made by [Chocax](https://github.com/Chocax) with Claude.

@@ -1,6 +1,5 @@
 # video-efectos-sonido
 
-<p align="center"><img src="../../docs/sound-effects.gif" width="80%" alt="Before and after: a silent explainer clip, then the same clip after the sound pass with its audio level meter moving"></p>
 
 **Makes Claude's motion graphics sound like a real editor scored them, not cheap electronic beeps.** It's a measured sound pass with a free CC0 sound library built in.
 

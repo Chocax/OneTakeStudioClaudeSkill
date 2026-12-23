@@ -1,0 +1,6 @@
+* text=auto
+*.mp4 binary
+*.wav binary
+*.webp binary
+*.min.js linguist-vendored
+examples/DidntShrink/film.js linguist-generated
